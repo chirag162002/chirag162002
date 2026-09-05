@@ -64,7 +64,6 @@ Full-stack AI application that ingests documents (PDF, Word, Excel, PowerPoint, 
 `MERN Stack`
 Full-stack crowdfunding platform where users can browse and invest in listed companies, while company owners manage their fundraising campaigns. Built as a final-year capstone project.
 
-> 📌 *Pin these (and any others you're proud of) from your profile page: Customize your pins → select repos.*
 
 ---
 
